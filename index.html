@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronice / Componente</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            padding: 15px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+            padding: 0;
+        }
+
+        nav ul li {
+            cursor: pointer;
+        }
+
+        h1, h2, h3 {
+            text-align: center;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .highlight {
+            background-color: yellow;
+            font-weight: bold;
+        }
+
+        img {
+            margin: 10px;
+            border-radius: 10px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        form {
+            margin-top: 20px;
+        }
+
+        input {
+            display: block;
+            margin-bottom: 10px;
+            padding: 5px;
+        }
+
+        button {
+            padding: 8px 12px;
+            margin-right: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Aici se vorbește despre componente</h1>
+    <nav>
+        <ul>
+            <h3>Home</h3>
+        </ul>
+    </nav>
+</header>
+
+<main class="container">
+
+    <h2 span class="highlight">Lucruri interesante</span></h2>
+
+    <p>
+        Totul poate începe cu schimbarea pastei termoconductoare până ajungi să îți placă fiecare lucru din calculator.
+    </p>
+
+    <p>
+        Componentele din calculatoare conțin în structură și <strong>aur</strong>.
+    </p>
+
+    <p>
+        Aproape toate procesoarele pot fi overclockate, <em>doar unele modele nu permit acest lucru</em>.
+    </p>
+
+    <img src="https://robots.net/wp-content/uploads/2023/09/9-best-gaming-pc-parts-for-2023-1694692262.jpg" width="500">
+    <img src="cacacila.jpg" width="300">
+
+    <h3 span class="highlight">Lista componentelor pe care le detin</span></h3>
+    <ul>
+        <h3>i9 10900KF / Ryzen 7 5800H<h3>
+        <h3>RTX 2060 Super / RTX 3060<h3>
+        <h3>500W PSU / baterie laptop<h3>
+        <h3>ROG motherboard G15CK<h3>
+        <h3>SSD 250GB<h3>
+    </ul>
+
+    <h3 span class="highlight"class="card"> Componente </h3>
+    <ol>
+        <h3>CPU</li>
+        <h3>GPU</li>
+        <h3>PSU</li>
+        <h3>Motherboard</li>
+        <h3>Cooler</li>
+        <h3>HDD</li>
+        <h3>SSD</li>
+        <h3>Front interface</li>
+        <h3>RAM</li>
+    </ol>
+
+    <div class="card">
+        <h3>Despre PSU</h3>
+        <h3>
+<img src="https://www.cgdirector.com/wp-content/uploads/media/2022/09/PSU-Form-Factors.jpg" width="350px">
+        </h3>
+        <p>
+         PSU (Power Supply Unit) sau sursa de alimentare este componenta care furnizează energie electrică tuturor pieselor din calculator. Ea transformă curentul alternativ (AC) din priză în curent continuu (DC), necesar funcționării componentelor precum placa de bază, procesorul, placa video și unitățile de stocare.
+O sursă de alimentare bună asigură stabilitate și protecție împotriva variațiilor de tensiune, prevenind deteriorarea componentelor. De asemenea, aceasta are mai mulți conectori speciali pentru a alimenta diferite piese ale sistemului.
+Pe scurt, PSU-ul este „inima energetică” a calculatorului, fără de care niciun component nu ar putea funcționa.
+        </p>
+    </div>
+    <section class="card">
+    <h3>Placa de bază</h3>
+    <h3>
+        <img src="https://chestiiutile.com/wp-content/uploads/2014/01/poza-conectori-placa-de-baza.jpg" width="350px">
+    </h3>
+        <p>
+           Placa de bază (motherboard) este componenta principală a unui calculator, care conectează și permite comunicarea între toate celelalte piese hardware. Pe aceasta sunt montate procesorul (CPU), memoria RAM, placa video (în unele cazuri) și alte componente esențiale.
+Ea conține circuite și sloturi speciale pentru extindere, precum și conectori pentru dispozitive de stocare (SSD, HDD) și periferice. Placa de bază gestionează fluxul de date și alimentarea componentelor, asigurând funcționarea corectă a întregului sistem.
+Pe scurt, fără placa de bază, calculatorul nu ar putea funcționa, deoarece aceasta este „scheletul” care leagă toate componentele între ele.
+        </p>
+    </section>
+
+    <h3>Formular</h3>
+    <form action="script.js" method="post">
+        <label for="name">Nume:</label>
+        <input type="text" id="name" name="name">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+
+        <label for="password">Parolă:</label>
+        <input type="password" id="password" name="password">
+
+        <button type="submit">Trimite</button>
+        <button type="reset">Șterge</button>
+    </form>
+
+</main>
+
+<footer>
+    <div>
+        <h4>Subscribe</h4>
+    </div>
+
+    <div>
+        <ul>
+            <li>Instagram: dxvid.skr</li>
+        </ul>
+    </div>
+</footer>
+
+</body>
+</html>
+
